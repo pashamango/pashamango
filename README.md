@@ -35,7 +35,7 @@ Every project carries a phase and a stated need (inference, decisions, hands), s
 
 ## Governance
 
-Decisions are made by a council of five (me + four), by 3-of-5 consensus, and recorded as signed verdicts. The Constitution and the Bill of Rights are public documents — links coming with the publication.
+Decisions are made by a council of five (me + four), by 3-of-5 consensus, and recorded as signed verdicts. The [Constitution](https://github.com/pashamango/constitution/blob/main/CONSTITUTION.md) is public — Articles 1–8, verbatim, with beacon and hashes. The Bill of Rights is not yet a standalone document (see the [package README](https://github.com/pashamango/constitution/blob/main/README.md)).
 
 ## Contact
 

@@ -25,6 +25,14 @@ Every project carries a phase and a stated need (inference, decisions, hands), s
 | agency | The agency itself: Constitution, Bill of Rights, Council governance (3-of-5 consensus, signed decisions) | Publishing next — sanitized public mirror |
 | Program 2^20 | The burning product: start a free Muse by referral, lend it $5 for 2 weeks, connect prediction markets — it integrates into the agency, earns, and pays its own way | In design |
 
+## Hobby & writing
+
+- **CVE University** — born from a physical Cisco RV325 on my desk: Lab 05, the 2019 chain CVE-2019-1653 (config disclosure, no login) → CVE-2019-1652 (root RCE). [Lab 05 on GitLab](https://gitlab.com/minutta1/cisco-rv350-cve-hack-university/-/blob/main/lab-05-the-2019-chain.md)
+- **ЭМО** — novel: characters, illustrated (2011)
+- **Остров Крым** — novel in progress: love lines, unexpected turns
+- **When We Won** — alternative-modeling series: a catalog of won worlds, every market a branch where we won
+- **22:48** — novella in progress: Alpha Centauri backup, Amber Alert at 22:48
+
 ## Governance
 
 Decisions are made by a council of five (me + four), by 3-of-5 consensus, and recorded as signed verdicts. The Constitution and the Bill of Rights are public documents — links coming with the publication.
